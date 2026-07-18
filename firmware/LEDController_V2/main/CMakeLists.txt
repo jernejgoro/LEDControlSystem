@@ -1,0 +1,2 @@
+idf_component_register(SRCS "main.c" "ledc_variables.c" "ledc_functions.c" "ledc_tasks.c" "ledc_http_handlers.c" "ledc_event_handlers.c" INCLUDE_DIRS ".")
+spiffs_create_partition_image(storage ../storage_data FLASH_IN_PROJECT)
