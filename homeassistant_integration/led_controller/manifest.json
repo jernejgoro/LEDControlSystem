@@ -1,0 +1,12 @@
+{
+  "domain": "led_controller",
+  "name": "LEDController",
+  "version": "0.8",
+  "documentation": "https://github.com/jernejgoro/LEDControlSystem",
+  "requirements": [],
+  "dependencies": [],
+  "config_flow": true,
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "codeowners": []
+}

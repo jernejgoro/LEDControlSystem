@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to the LEDController",
+        "description": "Enter a friendly name for Home Assistant, the device IP address and the port.",
+        "data": {
+          "name": "Friendly name for Home Assistant",
+          "host": "IP address",
+          "port": "Port"
+        }
+      },
+      "channel_config": {
+        "title": "Configure device outputs",
+        "data": {
+          "action": "Do you want to configure the device outputs?"
+        }
+      },
+      "channel_config_form": {
+        "title": "Configure device outputs",
+        "description": "Choose how many RGB and WHITE outputs the device should use.",
+        "data": {
+          "rgb_outputs": "RGB",
+          "w_outputs": "WHITE"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the device.",
+      "invalid_config": "Please enter a valid device address.",
+      "channel_config_error": "Invalid configuration.",
+      "timeout": "The device did not respond in time.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  }
+}
